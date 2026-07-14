@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Task Manager</h1>
+      <p id="stats" class="stats">Loading...</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input type="hidden" id="task-id">
+      <div class="form-group">
+        <label for="task-title">Task Title</label>
+        <input type="text" id="task-title" placeholder="Enter a new task..." required>
+      </div>
+      <button type="submit" id="submit-btn">Add Task</button>
+    </form>
+
+    <ul id="task-list" class="task-list"></ul>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
